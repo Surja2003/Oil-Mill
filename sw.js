@@ -1,4 +1,4 @@
-const C='oil-f16964eb217d';const F=["./","./manifest.webmanifest","./icon.png","./licenses.txt","./assets/index-DYs6XIn3.js","./assets/index-zcI9O5EY.css","./assets/noto-sans-bengali-bengali-wght-normal-DeF8kf4m.woff2","./assets/noto-sans-bengali-latin-ext-wght-normal-B4w0d5pX.woff2","./assets/noto-sans-bengali-latin-wght-normal-BEfni1Yl.woff2"];
+const C='oil-71151db381f8';const F=["./","./manifest.webmanifest","./icon.png","./licenses.txt","./assets/index-CDkWZDyr.js","./assets/index-hDPRaERD.css","./assets/noto-sans-bengali-bengali-wght-normal-DeF8kf4m.woff2","./assets/noto-sans-bengali-latin-ext-wght-normal-B4w0d5pX.woff2","./assets/noto-sans-bengali-latin-wght-normal-BEfni1Yl.woff2"];
 self.addEventListener('install',(e)=>e.waitUntil(caches.open(C).then((c)=>c.addAll(F)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',(e)=>e.waitUntil(caches.keys().then((k)=>Promise.all(k.filter((x)=>x!==C).map((x)=>caches.delete(x)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',(e)=>{const u=new URL(e.request.url);if(e.request.method!=='GET'||u.origin!==location.origin)return;
